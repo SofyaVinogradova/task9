@@ -1,0 +1,14 @@
+Задача 14_04 — Boost.Asio (сервер + клиент)
+
+Откройте в Visual Studio файл:
+  DroneMessaging.sln
+(он в этой же папке)
+
+Полный путь:
+  C:\Users\sofya\source\repos\DroneMessaging_14_04\DroneMessaging.sln
+
+Дубликат проекта (если нужен):
+  C:\Users\sofya\DroneMessaging_14_04\DroneMessaging.sln
+
+Сборка: Release, x64
+Сначала запустите Server.exe, потом Client.exe

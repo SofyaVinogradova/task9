@@ -1,0 +1,18 @@
+Задача 14_04 — обмен сообщениями между беспилотниками (Boost.Asio)
+
+1. Установите vcpkg (если ещё нет): https://github.com/microsoft/vcpkg
+2. В Visual Studio: Сервис → NuGet → Диспетчер пакетов NuGet → 
+   или включите интеграцию vcpkg: vcpkg integrate install
+3. Откройте DroneMessaging.sln
+4. Конфигурация: Release, платформа x64
+5. Соберите решение (при первой сборке vcpkg скачает Boost)
+
+Запуск:
+  1) Запустите Server.exe — сервер слушает порт 12345
+  2) Запустите Client.exe (можно несколько окон)
+  3) Вводите координаты, например: 55.75,37.61
+  4) Сервер эхо-вернёт то же сообщение и увеличит счётчик
+
+Если vcpkg не подключён к VS, из папки проекта:
+  vcpkg install
+  msbuild DroneMessaging.sln /p:Configuration=Release /p:Platform=x64
